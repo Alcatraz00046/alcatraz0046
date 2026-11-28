@@ -91,3 +91,6 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 - **Senaryodan sapmalar:** K07 biber damda değil yerde (gerçek kaynaklara göre), replik 'Biberler kuruyo'. K05 ve K09 replikleri kısaltıldı (4 sn'ye sığsın diye). K03'te 'Herkes gömleği…' repliği ikinci çekimde.
 - **Hâlâ açık:** Klipler yerel diske indirilemedi (Chrome indirmeleri kaydetmiyor). Seslerin hiçbiri dinlenerek kontrol edilemedi. Trabzon Caddesi'nin gerçek gece fotoğrafı ve 90'lar dondurmacı cephesi bulunamadı (yakın referanslar kullanıldı).
 - **Kurguda yazı:** K02 başında "KAHRAMANMARAŞ · AĞUSTOS 1996".
+
+## İndirme (2026-11-28 23:25)
+Kullanıcı Chrome'da indirme izni verdi. Tur 2'nin 10 klibi H3 projesinden 720p olarak indirildi → `~/Maras90lar/klipler/K01.mp4` … `K10.mp4`. Hepsi 8,04 sn, 720x1280, sesli (ortalama ses −17 ile −26 dB arası; ses izi boş değil). Sırayla birleştirilmiş ham önizleme: `~/Maras90lar/maras90lar_ham_onizleme.mp4` (80,4 sn, kurgu/yazı yok). Konuşma ve dudak uyumu hâlâ insan kulağıyla kontrol edilmeli.
