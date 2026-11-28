@@ -79,3 +79,5 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 | 07:31 | H3 | T2-K07 a (4 sn pan) + b (Uzat 4 sn, replik 'Biberler kuruyo') | 1 | 24 (168/320) | Kameraya dönüp konuşuyor; oran tutarlı. Ses dinlenemedi | 'Man filming drying red peppers' |
 | 07:36 | H3 | T2-K08 kare (x4; ref: sayfa, portre, 08-fuar-giris-kapisi-2002, 08-karakucak-fuar-2026, 08-fuar-gece-kalabalik-x) | 1 | 0 | 3. varyasyon: seyircilerle aynı boy, güreş halkası, dönme dolap | 'Man filming wrestling at fair' |
 | 07:42 | H3 | T2-K08 a (4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (192/320) | Kalabalık tezahürat, kameraya dönüp konuşuyor; oran tutarlı. Ses dinlenemedi | 'Wrestler lifts opponent in ring' |
+| 07:47 | H3 | T2-K09 kare (x4; ref: sayfa, portre, 09-kaleden-ulu-cami-x, 09-ulu-cami-minare-kale-x) | 1 | 0 | 4. varyasyon: sur yürüyüş yolunda yerlilerle aynı boy, minare, Ahır Dağı | 'Man recording city with camcorder' |
+| 07:53 | H3 | T2-K09 a (4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (216/320) | Gün batımı, kameraya dönüp konuşuyor. Ses dinlenemedi | 'Man looking at camera' |
