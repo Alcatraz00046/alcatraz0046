@@ -81,3 +81,13 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 | 07:42 | H3 | T2-K08 a (4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (192/320) | Kalabalık tezahürat, kameraya dönüp konuşuyor; oran tutarlı. Ses dinlenemedi | 'Wrestler lifts opponent in ring' |
 | 07:47 | H3 | T2-K09 kare (x4; ref: sayfa, portre, 09-kaleden-ulu-cami-x, 09-ulu-cami-minare-kale-x) | 1 | 0 | 4. varyasyon: sur yürüyüş yolunda yerlilerle aynı boy, minare, Ahır Dağı | 'Man recording city with camcorder' |
 | 07:53 | H3 | T2-K09 a (4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (216/320) | Gün batımı, kameraya dönüp konuşuyor. Ses dinlenemedi | 'Man looking at camera' |
+| 07:58 | H3 | T2-K10 kare (x4; ref: sayfa, portre, 02-2008, 10-sehir-merkezi-aksam-2011, T2-K03 kare) | 1 | 0 | 2. varyasyon: gece caddesi, simitçi, yayalarla aynı boy | 'Man holding camcorder on street' |
+| 08:04 | H3 | T2-K10 a (4 sn) + b (Uzat 4 sn, veda repliği + beyaz ışık) | 1 | 24 (240/320) | El sallıyor, sonda tam beyaz kare. Ses dinlenemedi | 'Man smiles into camcorder' |
+
+## Tur 2 bitiş özeti (2026-11-28)
+- **10/10 klip** yeniden üretildi: Omni 1.2 Flash, her klip 4 sn temel + 4 sn 'Uzat' = 8 sn, 9:16, 720p. Kareler Nano Banana 2.1 (0 kredi), hepsinde ölçek/oran cümlesi ve gerçek mekân fotoğrafı referansı.
+- **Krediler:** H3 (dort…) tur 2'de 240, toplam 320 (sınır 400); bakiye 728 doğrulandı. H2 toplam 120 (sınır 200). H1 0.
+- **Nerede:** H3 Flow projesi 'Kas 28 - 04:49' (bu tarayıcıda /u/1). Uzatılmış 8 sn'lik videolar: K01 'Man holding camcorder on street', K02 'Young man looking around street', K03 'Man walking on crowded pavement', K04 'Ice-cream master serving ice cream', K05 'Man filming pigeons in square', K06 'Man walking through copper bazaar', K07 'Man filming drying red peppers', K08 'Wrestler lifts opponent in ring', K09 'Man looking at camera', K10 'Man smiles into camcorder'.
+- **Senaryodan sapmalar:** K07 biber damda değil yerde (gerçek kaynaklara göre), replik 'Biberler kuruyo'. K05 ve K09 replikleri kısaltıldı (4 sn'ye sığsın diye). K03'te 'Herkes gömleği…' repliği ikinci çekimde.
+- **Hâlâ açık:** Klipler yerel diske indirilemedi (Chrome indirmeleri kaydetmiyor). Seslerin hiçbiri dinlenerek kontrol edilemedi. Trabzon Caddesi'nin gerçek gece fotoğrafı ve 90'lar dondurmacı cephesi bulunamadı (yakın referanslar kullanıldı).
+- **Kurguda yazı:** K02 başında "KAHRAMANMARAŞ · AĞUSTOS 1996".
