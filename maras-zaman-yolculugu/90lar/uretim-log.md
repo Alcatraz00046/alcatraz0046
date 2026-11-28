@@ -70,3 +70,5 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 | 06:40 | – | Chrome eklentisi koptu, kullanıcı yeniden bağladı. Bu tarayıcıda hesap indeksleri değişti: H3 (dort…) artık /u/1, H2 /u/2 | – | – | – | – |
 | 06:48 | H3 | T2-K04 kare (ref: sayfa, portre, 04-dondurmaci-kazan-2019, 00-maras-sokak-1990). 1. gönderim 1:1 çıktı (oran sıfırlanmış) → 9:16 ile yeniden | 2 | 0 | 1. varyasyon: ustayla aynı boy, okunur tabela yok | 'Man watching ice-cream master' |
 | 06:55 | H3 | T2-K04 a (4 sn) + b (Uzat 4 sn) | 1 | 24 (96/320) | Usta dondurmayı çekiyor, tabak veriyor, karakter yiyor; oran tutarlı. Ses dinlenemedi | 'Ice-cream master serving ice cream' |
+| 07:00 | H3 | T2-K05 kare (x4; ref: sayfa, portre, 02-kibris-meydani-x, 05-kibris-meydani-1966) | 1 | 0 | 2. varyasyon: anıt, bayraklar, güvercinler, Ahır Dağı; oranlı | 'Man filming monument with camcorder' |
+| 07:06 | H3 | T2-K05 a (4 sn, kameraya dönüş) + b (Uzat 4 sn, replik) | 1 | 24 (120/320) | Tur 1'deki sorun giderildi: kameraya dönüp anıtı gösteriyor. Ses dinlenemedi | 'Man filming pigeons in square' |
