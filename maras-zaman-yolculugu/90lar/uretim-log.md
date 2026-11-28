@@ -75,3 +75,5 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 | 07:12 | H3 | T2-K06 kare (x4; ref: sayfa, portre, 06-kapali-carsi-1967, 06-kapali-carsi-x, 00-maras-sokak-1990) | 1 | 0 | 3. varyasyon: tonozlu çarşı, bakırcılar, esnafla aynı ölçek | 'Man filming in old bazaar' |
 | 07:18 | H3 | T2-K06 a (4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (144/320) | Çarşıda yürüyüş ve konuşma, oran tutarlı. Ses dinlenemedi | 'Man walking through copper bazaar' |
 | 07:19 | – | K07 notu: gerçek kaynaklara göre Maraş biberi damda değil yerde/avluda bezlere serilerek kurutuluyor → sahne yerde kurutmaya, replik 'Biberler kuruyo' olarak uyarlandı | – | – | – | – |
+| 07:25 | H3 | T2-K07 kare (ref: sayfa, portre, 07-biber-sergi-kurutma-2025, 02-2008). 1. gönderim sessizce düştü, kısaltılmış prompt'la 2. deneme | 2 | 0 | 2. varyasyon: yere serili biber, köylülerle aynı ölçek, Ahır Dağı | 'Man filming drying peppers' |
+| 07:31 | H3 | T2-K07 a (4 sn pan) + b (Uzat 4 sn, replik 'Biberler kuruyo') | 1 | 24 (168/320) | Kameraya dönüp konuşuyor; oran tutarlı. Ses dinlenemedi | 'Man filming drying red peppers' |
