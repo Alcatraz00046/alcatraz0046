@@ -67,3 +67,6 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 | 05:56 | H3 | T2-K02 a (Kareler ilk=beyaz, son=kare, 4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (48/320) | Beyazdan açılış, sonra yakınlaşarak konuşma; oran ve yüz tutarlı. Ses dinlenemedi | 'Young man looking around street' |
 | 06:02 | H3 | T2-K03 kare (x4; ref: sayfa, portre, T2-K02 kare, 03-sebze-hali, 00-maras-sokak-1990) | 1 | 0 | 4. varyasyon: gazete standı, dükkânlar, dolmuş; yayalarla aynı ölçek | 'Man filming street with camcorder' |
 | 06:07 | H3 | T2-K03 a (4 sn) + b (Uzat 4 sn) | 1 | 24 (72/320) | Yürüyüş doğal, oran tutarlı. Ses dinlenemedi | 'Man walking on crowded pavement' |
+| 06:40 | – | Chrome eklentisi koptu, kullanıcı yeniden bağladı. Bu tarayıcıda hesap indeksleri değişti: H3 (dort…) artık /u/1, H2 /u/2 | – | – | – | – |
+| 06:48 | H3 | T2-K04 kare (ref: sayfa, portre, 04-dondurmaci-kazan-2019, 00-maras-sokak-1990). 1. gönderim 1:1 çıktı (oran sıfırlanmış) → 9:16 ile yeniden | 2 | 0 | 1. varyasyon: ustayla aynı boy, okunur tabela yok | 'Man watching ice-cream master' |
+| 06:55 | H3 | T2-K04 a (4 sn) + b (Uzat 4 sn) | 1 | 24 (96/320) | Usta dondurmayı çekiyor, tabak veriyor, karakter yiyor; oran tutarlı. Ses dinlenemedi | 'Ice-cream master serving ice cream' |
