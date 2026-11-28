@@ -72,3 +72,6 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 | 06:55 | H3 | T2-K04 a (4 sn) + b (Uzat 4 sn) | 1 | 24 (96/320) | Usta dondurmayı çekiyor, tabak veriyor, karakter yiyor; oran tutarlı. Ses dinlenemedi | 'Ice-cream master serving ice cream' |
 | 07:00 | H3 | T2-K05 kare (x4; ref: sayfa, portre, 02-kibris-meydani-x, 05-kibris-meydani-1966) | 1 | 0 | 2. varyasyon: anıt, bayraklar, güvercinler, Ahır Dağı; oranlı | 'Man filming monument with camcorder' |
 | 07:06 | H3 | T2-K05 a (4 sn, kameraya dönüş) + b (Uzat 4 sn, replik) | 1 | 24 (120/320) | Tur 1'deki sorun giderildi: kameraya dönüp anıtı gösteriyor. Ses dinlenemedi | 'Man filming pigeons in square' |
+| 07:12 | H3 | T2-K06 kare (x4; ref: sayfa, portre, 06-kapali-carsi-1967, 06-kapali-carsi-x, 00-maras-sokak-1990) | 1 | 0 | 3. varyasyon: tonozlu çarşı, bakırcılar, esnafla aynı ölçek | 'Man filming in old bazaar' |
+| 07:18 | H3 | T2-K06 a (4 sn) + b (Uzat 4 sn, replik) | 1 | 24 (144/320) | Çarşıda yürüyüş ve konuşma, oran tutarlı. Ses dinlenemedi | 'Man walking through copper bazaar' |
+| 07:19 | – | K07 notu: gerçek kaynaklara göre Maraş biberi damda değil yerde/avluda bezlere serilerek kurutuluyor → sahne yerde kurutmaya, replik 'Biberler kuruyo' olarak uyarlandı | – | – | – | – |
