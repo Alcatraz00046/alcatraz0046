@@ -40,3 +40,9 @@ Not: Fotoğraflar sohbette; Flow'a yüklemek için dosya olarak `~/Maras90lar/ye
 - **V4 · 2000'ler (mevcut `03-donemler/2000ler-kar.md` ile):** #11 (karlı Arasta Çarşısı), #22 (2003), #16a-c (2009 Gazi Ortaokulu).
 - Belirsiz / şimdilik dışarıda: #1, #2, #3, #4, #5, #6 (yer bilgisi yok).
 - Dosyası olmayanlar (sohbete yapıştırılmış, diske düşmemiş): #1–#10, #12, #13 → `~/Maras90lar/yeni-fotolar/` klasörüne kaydedilmeli.
+
+## Kayıp fotoğraflar kurtarıldı ve bekleyenlerden kare üretimi (2026-11-29)
+
+- Sohbete ara mesajla yapıştırılan #1–#10, #12, #13 fotoğrafları oturum kaydındaki (`queued_command`) gömülü görsellerden çıkarıldı ve `~/Maras90lar/yeni-fotolar/` klasörüne liste numaralarıyla kaydedildi (ham kopyalar: `~/Maras90lar/sohbet-gorselleri/ara/`).
+- Kullanıcı kuralı: yeri bilinmeyen fotoğraflarda karakter konuşmaz (sessiz sahne).
+- Bekleyen #1–#6 için H3'te kareler üretildi (x4, 0 kredi, selfie çubuğu, sokak seviyesi): G01 yağmurlu sokak/cumbalı ev, G02 Şekerdere kavşağı/türbe, G03 K.Maraş kartpostalı apartmanlar, G04 Sütçü İmam çeşmesi, G05 köy meydanında sofra, G06 Meslek Yüksekokulu 1978. Görseller: `~/Maras90lar/bekleyenler/`. Video üretilmedi; kullanıcı onayı bekleniyor.
