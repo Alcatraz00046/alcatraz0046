@@ -18,7 +18,7 @@ Not: Gerçek fotoğraflardaki yazılar (pankart, tabelalar) okunur istenmiyor; p
 
 | Klip | Hesap | Kare | Video | Kredi | Sonuç |
 |---|---|---|---|---|---|
-| B01 1980 | H3 (dortnaladam) | x4, 2. varyasyon (pankart, Atatürk portresi, bayraklar) | beyaz→kare 4 sn + Uzat 4 sn (replik) | 24 (H3: 392/400) | Beyazdan açılış, omzunun üstünden koşuya bakıyor, kameraya konuşuyor |
+| B01 1980 | H3 (dortnaladam) | x4, 2. varyasyon (pankart, Atatürk portresi, bayraklar) | beyaz→kare 4 sn + Uzat 4 sn (replik) | 24 (H3: 392/400) | Beyazdan açılış, omzunun üstünden korteje bakıyor, kameraya konuşuyor |
 | B02 1988 | H2 (musakmkz00) | x4, 1. varyasyon (kalabalık, bayraklar, kale tepesi) | beyaz→kare 4 sn + Uzat 4 sn (replik, sonda kamerayı kalabalığa/kaleye çeviriyor) | 24 (H2: 144/200) | Çevirme hareketi doğal |
 | B03 2003 | H2 | x4, balkon varyasyonu (renkli yüksek bina, tören alanı) | beyaz→kare 4 sn + Uzat 4 sn (replik, el sallama, beyaz ışık) | 24 (H2: 168/200) | Sonda tam beyaz |
 
