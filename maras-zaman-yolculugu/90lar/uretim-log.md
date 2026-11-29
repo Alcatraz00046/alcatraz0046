@@ -98,3 +98,7 @@ Kullanıcı Chrome'da indirme izni verdi. Tur 2'nin 10 klibi H3 projesinden 720p
 ## Kurgu v1 (2026-11-29)
 
 `~/Maras90lar/maras90lar_kurgu_v1.mp4` — 81 sn, 720x1280, H.264 + AAC. K01–K10 düz kesme; K02'de 1,5–5,7 sn arası yumuşak giriş/çıkışlı **"KAHRAMANMARAŞ · AĞUSTOS 1996"** yazısı (Arial Bold, beyaz, gölgeli, alt bölüm). Her klibin sesi loudnorm ile −16 LUFS'e eşitlendi (klipler arası ses farkı giderildi). Müzik eklenmedi. Konuşma/dudak uyumu hâlâ dinlenerek kontrol edilmeli.
+
+## Kurgu v2 — müzikli (2026-11-29)
+
+`~/Maras90lar/maras90lar_kurgu_v2_muzikli.mp4` — v1 + fon müziği. Müzik `araclar/muzik.py` ile yerelde bestelendi (telifsiz, kredi harcanmadı): 96 BPM, D hicaz esintili melodi, synth pad, bas, hafif davul/darbuka vuruşları, kaset sıcaklığı ve tıslaması; ilk 2 ölçü davulsuz (beyaz ışık açılışı), 2,5 sn giriş / 3 sn çıkış. Ham müzik: `~/Maras90lar/muzik/fon_v1.wav`. Miks: müzik ≈ −13 dB, konuşma gelince sidechain ile otomatik kısılıyor. Kulakla dinlenmedi.
