@@ -1,0 +1,20 @@
+# Maraş 1970'ler–80'ler — Google Flow, 9:16, vlog kamera dili
+
+Yolcu (karakter sayfası + portre) yaz aylarında 1976'dan 1983'e Maraş merkezini geziyor. Kamera dili `90lar/senaryo-vlog.md` ile aynı (görüntü onun el kamerasının kaydı, kamera kadrajda görünmez). Kıyafet: karakter sayfasındaki krem desenli gömlek + kot + beyaz ayakkabı (yaz, ceket yok). Sonradan efekt yok (kullanıcı VHS'i beğenmedi); dönem hissi prompt'ta.
+
+**Yöntem:** A kare (Nano Banana, x4, 0 kredi) → B1 Omni 1.2 Flash Kareler 4 sn → B2 Uzat 4 sn (replik). Klip başına 24 kredi, toplam 96. **Hesap:** H1 (46musaozay, sınır 200).
+C01 beyazdan açılır, C04 beyaz ışıkla biter; aradakiler düz kesme.
+
+| Klip | Yıl / yer | Referans | Mod | Replik |
+|---|---|---|---|---|
+| C01 | 1976 · Ulu Cami ile Kıbrıs Meydanı arası | `20-ulu-cami-kibris-meydani-arasi-1976` | SELFIE, yürüyerek; arkada ağaçlı cadde, yaya üst geçidi, bej-kırmızı otobüs, yeşil kale tepesi, minare, Ahır Dağı | "Ede'ler, yetmiş altı! Kale tepesi yemyeşil..." |
+| C02 | 1982 · Kıbrıs Meydanı | `18-kibris-meydani-panorama-1982` | SELFIE → ÇEVİR: durakta, sonra kamerayı yanaşan kırmızı-beyaz belediye otobüsüne çevirir | "Seksen iki, Kıbrıs Meydanı... Otobüs geliyo, binelim mi?" |
+| C03 | 1983 · Öz Kahramanmaraş otobüsü, okul gezisi | `15-oz-kahramanmaras-otobusu-1983` | SELFIE, otobüsün önünde, yanında gezi kafilesi | "Seksen üç, okul gezisi gardaşlar... Herkes hazır!" |
+| C04 | 1983 · Kale dibi, Acar Hamamı yokuşu, Şan Sineması önü | `23-kale-dibi-acar-hamam-san-sinemasi-1983` | SELFIE, yokuşta yürüyerek; yanda yüksek taş kale duvarı, park etmiş Murat 124 ve otobüs; sonda beyaz ışık | "Kale dibi, Şan Sineması'nın önü... Galan bu kadar ede'ler!" |
+
+## Üretim kaydı (2026-11-29)
+
+- H1 (46musaozay) projesi "Kas 29 - 15:32" açıldı; karakter, portre, beyaz kare ve 4 mekân fotoğrafı yüklendi.
+- 4 kare (x4, 0 kredi) iyi çıktı. Seçilen: C01 3. var. (kale tepesi + minare), C02 1. var. (kırmızı-beyaz otobüs), C03 "Man grinning in front of..." (otobüs + kafile), C04 2. var. (kale duvarı + Murat 124).
+- 4 × 4 sn video (Omni 1.2 Flash, 48 kredi) üretildi ve indirildi: `~/Maras90lar/70ler80ler/klipler/C0x-yıl-a.mp4`. Görüntü iyi; yüz/kıyafet tutarlı.
+- **Sorun:** H1 ücretsiz plan — editörde "Uzat" kapalı ("Yükselt" istiyor) ve 48 krediden sonra "yeterli krediniz yok" uyarısı. Yükselt'e tıklanmadı. Replikli ikinci 4 sn'ler üretilemedi. Her klibin son karesi çıkarıldı (`C0x-yıl-son.jpg`); ikinci yarılar başka hesapta bu karelerden Kareler moduyla üretilebilir (12'şer kredi).
