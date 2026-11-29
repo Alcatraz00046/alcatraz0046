@@ -21,3 +21,12 @@ C01 beyazdan açılır, C04 beyaz ışıkla biter; aradakiler düz kesme.
 - Kullanıcı H2 (musakmkz00) sınırını 200 → 216'ya çıkardı. H2 projesine 4 son kare yüklendi; her biri Kareler modunda ilk kare olarak kullanılıp replikli ikinci 4 sn üretildi (4 × 12 = 48 kredi, H2: 216/216). İndirildi: `C0x-yıl-b.mp4`.
 - Birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v1.mp4` (32,4 sn). Her klip a+b (b'nin tekrar eden ilk karesi kırpıldı), üstte yer + yıl yazısı (KAHRAMANMARAŞ 1976 / KIBRIS MEYDANI 1982 / OKUL GEZİSİ 1983 / KALE DİBİ 1983), ses −16 LUFS. Efekt yok. Konuşma/dudak uyumu dinlenmedi.
 - Kredi durumu: H1 bitti (ücretsiz plan), H2 216/216 doldu, H3 392/400 (8 kaldı).
+
+## Düzeltme — kesik konuşmalar (2026-11-29)
+
+- Kullanıcı konuşmaların yarıda kesildiğini fark etti. Whisper (medium) dökümü: C01-b "kaynayıyo" sığmamış (ses 4,00 sn'de kesiliyor), C02-b "Otobüs geliyo, binelim mi?" hiç söylenmemiş, C04-b "Galan bu kadar ede'ler" sığmamış; C03-b tam. Kurguda kesme yok (yalnızca b'nin tekrar eden ilk karesi, 0,04 sn). Sebep: repliklerin 4 sn'lik parçaya fazla uzun olması.
+- Kullanıcı H3 (dortnaladam) sınırını 400 → 440'a çıkardı. H3 projesine C01/C02/C04 son kareleri yüklendi; kısaltılmış repliklerle, "cümleyi ilk 2–2,5 sn'de bitirir" talimatıyla yeniden üretildi (3 × 12 = 36 kredi, H3: 428/440):
+  - C01-b2: "Yetmiş altı ede'ler, çarşı kaynayıyo!" → söz 2,70 sn'de bitiyor
+  - C02-b2: "Seksen iki! Otobüs geliyo, binelim mi?" → 2,46 sn'de bitiyor, sonra kamera otobüse dönüyor
+  - C04-b2: "Galan bu kadar ede'ler!" → 1,84 sn'de bitiyor, el sallıyor, beyaz ışık
+- Yeni birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v2.mp4` (32,4 sn), aynı yazılar ve ses ayarı. Tam dökümde dört replik de eksiksiz. Not: model "gardaşlar"ı (C03) "kardeşler" diye söylüyor; ağız hafif.
