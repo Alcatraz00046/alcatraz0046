@@ -39,3 +39,10 @@ C01 beyazdan açılır, C04 beyaz ışıkla biter; aradakiler düz kesme.
   - C02: Kıbrıs Meydanı'na bakan balkonda, sardunyalı korkuluk, aşağıda kırmızı-beyaz otobüsler.
 - Videolar (Omni 1.2 Flash, 4 sn, 12'şer kredi): C01-a beyaz→kare (sessiz), C01-b kareden replik ("Yetmiş altı ede'ler, çarşı kaynayıyo!" 2,5 sn'de bitiyor); C02-a kareden replik + kamerayı otobüse çevirme ("Seksen iki! Otobüs geliyo, binelim mi?" 2,4 sn), C02-b C02-a'nın son karesinden meydan/otobüs. C02-b'nin son saniyesinde kamera kendine dönünce Flow farklı bir yüz üretti → C02-b 2,4 sn'de kesildi.
 - Dosyalar: `~/Maras90lar/olcek-duzeltme/`. Yeni birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v3.mp4` (30,7 sn). Dört replik tam.
+
+## Düzeltme — C01 üst geçit kaldırıldı (2026-11-29)
+
+- Kullanıcı: 1976'da çarşıda öyle bir üst geçit yoktu; karakteri kaldırımda yürütmek yeterdi. Üst geçitli C01 iptal.
+- Yeni kare (H3, Nano Banana x4, 0 kredi): ağaçlı caddenin taş kaldırımında, sokak seviyesinde, kamera göz hizasında, yanındaki yayalarla aynı boyda; arkada apartmanlar, bej-kırmızı otobüs, kale tepesi, minare, dağ. Prompt'ta "köprü/üst geçit/balkon ekleme" yasağı.
+- Video: tek 4 sn klip (son 12 kredi, H3: 512/512), replik "Yetmiş altı ede'ler, çarşı kaynayıyo!" 2,7 sn'de bitiyor. Beyaz açılış kurguda (0,8 sn beyazdan açılma), yazı süresi 4 sn'ye uyduruldu.
+- Yeni birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v4.mp4` (26,7 sn). Dört replik tam. Krediler bitti: H1 0, H2 216/216, H3 512/512.
