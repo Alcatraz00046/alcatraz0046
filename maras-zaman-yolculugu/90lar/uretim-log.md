@@ -106,3 +106,14 @@ Kullanıcı Chrome'da indirme izni verdi. Tur 2'nin 10 klibi H3 projesinden 720p
 ## Senaryo v3 — vlog kamera dili (2026-11-29)
 
 Kullanıcı kurgunun yapay durduğunu söyledi; Flow ile devam, prompt'lar vlog tarzında yeniden yazıldı → `senaryo-vlog.md`. Görüntünün tamamı kahramanın VHS-C kamerasının kaydı (kamera kadrajda görünmez). İki mod: SELFIE (kol boyu, objektif kendine) ve ÇEVİR (kamerayı sahneye çevirir, sesi kadraj dışından). Her klip A kare + B1 4 sn + B2 Uzat 4 sn; her parçada tek hareket, tek kısa cümle. Amatör kamera kusurları (hafif sallantı, netlik arama, pozlama oturması) eklendi. Henüz üretim yapılmadı, kredi harcanmadı.
+
+## Senaryo v3 denemesi — K02, K04 (2026-11-29)
+
+| Hesap | Adım | Kredi | Sonuç |
+|---|---|---|---|
+| H3 | K02 kare (SELFIE, x4; ref: sayfa, portre, 02-2008, 02-kibris-x) | 0 | 4. varyasyon: kol kadrajdan giriyor, kamera görünmüyor |
+| H3 | K02 B1 (ilk=beyaz, son=kare, 4 sn) + B2 Uzat 4 sn (replik) | 24 (H3: 344/400) | Beyazdan açılış, şaşkın bakış, sonra kameraya konuşma. Ses dinlenemedi |
+| H3 | K04 kare (ÇEVİR, x4; ref: 04-dondurmaci-2019, 04-dovme-2020, 00-sokak-1990) | 0 | 2. varyasyon: tezgâh üstünden usta, alt kenarda saatli el |
+| H3 | K04 B1 (4 sn) + B2 Uzat 4 sn (kamerayı kendine çevirir, tadar, replik) | 24 (H3: 368/400) | Usta kesip tabağı uzatıyor → selfie'ye dönüş. B2'de yüz karakter sayfasından biraz farklı (saç daha hacimli, gömlek deseni farklı) |
+
+İndirildi: `~/Maras90lar/klipler/v3/K02.mp4`, `K04.mp4` (8,04 sn, 720x1280, sesli).
