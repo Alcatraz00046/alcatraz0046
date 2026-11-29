@@ -18,3 +18,6 @@ C01 beyazdan açılır, C04 beyaz ışıkla biter; aradakiler düz kesme.
 - 4 kare (x4, 0 kredi) iyi çıktı. Seçilen: C01 3. var. (kale tepesi + minare), C02 1. var. (kırmızı-beyaz otobüs), C03 "Man grinning in front of..." (otobüs + kafile), C04 2. var. (kale duvarı + Murat 124).
 - 4 × 4 sn video (Omni 1.2 Flash, 48 kredi) üretildi ve indirildi: `~/Maras90lar/70ler80ler/klipler/C0x-yıl-a.mp4`. Görüntü iyi; yüz/kıyafet tutarlı.
 - **Sorun:** H1 ücretsiz plan — editörde "Uzat" kapalı ("Yükselt" istiyor) ve 48 krediden sonra "yeterli krediniz yok" uyarısı. Yükselt'e tıklanmadı. Replikli ikinci 4 sn'ler üretilemedi. Her klibin son karesi çıkarıldı (`C0x-yıl-son.jpg`); ikinci yarılar başka hesapta bu karelerden Kareler moduyla üretilebilir (12'şer kredi).
+- Kullanıcı H2 (musakmkz00) sınırını 200 → 216'ya çıkardı. H2 projesine 4 son kare yüklendi; her biri Kareler modunda ilk kare olarak kullanılıp replikli ikinci 4 sn üretildi (4 × 12 = 48 kredi, H2: 216/216). İndirildi: `C0x-yıl-b.mp4`.
+- Birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v1.mp4` (32,4 sn). Her klip a+b (b'nin tekrar eden ilk karesi kırpıldı), üstte yer + yıl yazısı (KAHRAMANMARAŞ 1976 / KIBRIS MEYDANI 1982 / OKUL GEZİSİ 1983 / KALE DİBİ 1983), ses −16 LUFS. Efekt yok. Konuşma/dudak uyumu dinlenmedi.
+- Kredi durumu: H1 bitti (ücretsiz plan), H2 216/216 doldu, H3 392/400 (8 kaldı).
