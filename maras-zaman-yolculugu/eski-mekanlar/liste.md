@@ -7,7 +7,7 @@ Not: Fotoğraflar sohbette; Flow'a yüklemek için dosya olarak `~/Maras90lar/ye
 |---|---|---|---|
 | 1 | Yağmurlu sokak köşesi, cumbalı eski taş-ahşap ev, ıslak asfalt | (sorulacak) | Günümüz fotoğrafı gibi |
 | 2 | Kavşak, kubbeli türbe, ağaçlı yollar, tepedeki şehir — üstte "Şekerdere" yazısı | (sorulacak; yazıya göre Şekerdere) | 80'ler/90'lar araçları |
-| 3 | Renkli kartpostal, "K.MARAŞ", uzun apartman sıraları, dağ | 1970 Kıbrıs Meydanı (tahmini eşleşme, kullanıcıya teyit sorulacak) | 60'lar-70'ler kartpostalı |
+| 3 | Renkli kartpostal, "K.MARAŞ", uzun apartman sıraları, dağ | Trabzon Caddesi, 1970 (kullanıcı) | 60'lar-70'ler kartpostalı |
 | 4 | Sütçü İmam çeşmesi/kitabesi (1936), Uzunoluk Hamamı, tulumbada çocuk | (sorulacak) | Renklendirme/restorasyon (Adnan Öztürk) |
 | 5 | Siyah-beyaz, köy meydanında uzun sofralarda kalabalık yemek | (sorulacak) | Düğün/hayır yemeği gibi |
 | 6 | Taş bina, "Kahraman Maraş Meslek Teknik Yüksek Okulu 1978", Vosvos | (sorulacak; tabelaya göre MYO 1978) | Renklendirme (Adnan Öztürk) |
@@ -54,3 +54,4 @@ Not: Fotoğraflar sohbette; Flow'a yüklemek için dosya olarak `~/Maras90lar/ye
 - 1. parçalar (kareden, 4 sn): G04 "Sütçü İmam Çeşmesi!" (1,9 sn), G06 "Meslek Yüksekokulu, yetmiş sekiz!" (1,8 sn); G01, G02, G03, G05 sessiz (yer bilinmiyor). 2. parçalar 1. parçaların son karesinden, sessiz yürüyüş. 12 × 12 = 144 kredi (H3: 800/944; kalan 144 bekleyen 1996 videosu için).
 - Birleşik: `~/Maras90lar/bekleyenler/maras_kareler_v1.mp4` (48,6 sn). Sıra dönem sırası: G05 köy sofrası (60'lar) → G03 apartmanlar (~1970) → G04 Sütçü İmam çeşmesi (70'ler) → G06 MYO 1978 → G02 Şekerdere (80'ler) → G01 yağmurlu sokak. Yazı yalnız G04 ve G06'da. Beyaz geçiş yok, efekt yok, ses −16 LUFS.
 - v2 (kullanıcı isteği): G03'e "K.MARAŞ APARTMANLARI / ~1970", G02'ye "ŞEKERDERE KAVŞAĞI / 80'LER" yazısı eklendi. `~/Maras90lar/bekleyenler/maras_kareler_v2.mp4` (+ telefon için `_kucuk`).
+- v3 (kullanıcı): G03 yazısı "TRABZON CADDESİ / 1970" olarak düzeltildi (#3 kartpostal = Trabzon Caddesi 1970). `~/Maras90lar/bekleyenler/maras_kareler_v3.mp4` (+ `_kucuk`).
