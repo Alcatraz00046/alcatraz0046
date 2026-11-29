@@ -29,3 +29,5 @@ Birleşik: `~/Maras90lar/12subat/12subat_bayrami_v1.mp4` (24,3 sn): her klibe ü
 
 ntsc-rs v0.9.7 (resmî sürüm, `~/Maras90lar/araclar/ntsc-rs/`), komut satırı aracı, varsayılan ayarlar. Her klip önce 480 satıra indirilip efektlendi (`ntsc-rs-cli -i klip -o vhs/klip --scale 480`), sonra 720x1280'e büyütüldü; yazılar efektten **sonra** eklendi (efekt önce uygulanınca yazılar da bozuluyordu).
 Çıktı: `~/Maras90lar/12subat/12subat_bayrami_v1_vhs.mp4` (24,3 sn). Karşılaştırma: `~/Maras90lar/12subat/karsilastirma_vhs.png`. Klip başına işlem süresi birkaç saniye, kredi yok.
+
+**Karar:** Kullanıcı VHS (ntsc-rs) görünümünü beğenmedi; videolar orijinal (efektsiz) hâliyle kalacak. Asıl sürüm: `12subat_bayrami_v1.mp4`.
