@@ -102,3 +102,7 @@ Kullanıcı Chrome'da indirme izni verdi. Tur 2'nin 10 klibi H3 projesinden 720p
 ## Kurgu v2 — müzikli (2026-11-29)
 
 `~/Maras90lar/maras90lar_kurgu_v2_muzikli.mp4` — v1 + fon müziği. Müzik `araclar/muzik.py` ile yerelde bestelendi (telifsiz, kredi harcanmadı): 96 BPM, D hicaz esintili melodi, synth pad, bas, hafif davul/darbuka vuruşları, kaset sıcaklığı ve tıslaması; ilk 2 ölçü davulsuz (beyaz ışık açılışı), 2,5 sn giriş / 3 sn çıkış. Ham müzik: `~/Maras90lar/muzik/fon_v1.wav`. Miks: müzik ≈ −13 dB, konuşma gelince sidechain ile otomatik kısılıyor. Kulakla dinlenmedi.
+
+## Senaryo v3 — vlog kamera dili (2026-11-29)
+
+Kullanıcı kurgunun yapay durduğunu söyledi; Flow ile devam, prompt'lar vlog tarzında yeniden yazıldı → `senaryo-vlog.md`. Görüntünün tamamı kahramanın VHS-C kamerasının kaydı (kamera kadrajda görünmez). İki mod: SELFIE (kol boyu, objektif kendine) ve ÇEVİR (kamerayı sahneye çevirir, sesi kadraj dışından). Her klip A kare + B1 4 sn + B2 Uzat 4 sn; her parçada tek hareket, tek kısa cümle. Amatör kamera kusurları (hafif sallantı, netlik arama, pozlama oturması) eklendi. Henüz üretim yapılmadı, kredi harcanmadı.
