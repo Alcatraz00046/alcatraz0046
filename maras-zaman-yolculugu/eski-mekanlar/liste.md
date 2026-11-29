@@ -47,3 +47,9 @@ Not: Fotoğraflar sohbette; Flow'a yüklemek için dosya olarak `~/Maras90lar/ye
 - Kullanıcı kuralı: yeri bilinmeyen fotoğraflarda karakter konuşmaz (sessiz sahne).
 - Bekleyen #1–#6 için H3'te kareler üretildi (x4, 0 kredi, selfie çubuğu, sokak seviyesi): G01 yağmurlu sokak/cumbalı ev, G02 Şekerdere kavşağı/türbe, G03 K.Maraş kartpostalı apartmanlar, G04 Sütçü İmam çeşmesi, G05 köy meydanında sofra, G06 Meslek Yüksekokulu 1978. Görseller: `~/Maras90lar/bekleyenler/`. Video üretilmedi; kullanıcı onayı bekleniyor.
 - G02 ilk turda karakter dev çıktı, G03 #1'de de → ikisi "yanındaki yayalarla aynı baş hizası" kuralıyla yeniden üretildi (`~/Maras90lar/bekleyenler/kareler_yeni_G02_G03.png`). Kullanıcı seçimi: **G02 → 1 (yeni), G03 → 1 (yeni)**. G01/G04/G05/G06 için öneri 3 (onay bekliyor). Video ve kredi kararı bekleniyor.
+
+### Bekleyenlerden video — üretim (2026-11-29)
+
+- H3 sınırı 944'e çıkarıldı (kullanıcı onayı). Seçilen kareler: G01 3, G02 1 (yeni), G03 1 (yeni), G04 3, G05 3, G06 3; Flow'da `G0x-kare`.
+- 1. parçalar (kareden, 4 sn): G04 "Sütçü İmam Çeşmesi!" (1,9 sn), G06 "Meslek Yüksekokulu, yetmiş sekiz!" (1,8 sn); G01, G02, G03, G05 sessiz (yer bilinmiyor). 2. parçalar 1. parçaların son karesinden, sessiz yürüyüş. 12 × 12 = 144 kredi (H3: 800/944; kalan 144 bekleyen 1996 videosu için).
+- Birleşik: `~/Maras90lar/bekleyenler/maras_kareler_v1.mp4` (48,6 sn). Sıra dönem sırası: G05 köy sofrası (60'lar) → G03 apartmanlar (~1970) → G04 Sütçü İmam çeşmesi (70'ler) → G06 MYO 1978 → G02 Şekerdere (80'ler) → G01 yağmurlu sokak. Yazı yalnız G04 ve G06'da. Beyaz geçiş yok, efekt yok, ses −16 LUFS.
