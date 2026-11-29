@@ -24,3 +24,8 @@ Not: Gerçek fotoğraflardaki yazılar (pankart, tabelalar) okunur istenmiyor; p
 
 Klipler: `~/Maras90lar/12subat/klipler/B01-1980.mp4`, `B02-1988.mp4`, `B03-2003.mp4` (8,04 sn, 720x1280, sesli).
 Birleşik: `~/Maras90lar/12subat/12subat_bayrami_v1.mp4` (24,3 sn): her klibe üstte "KAHRAMANMARAŞ / 12 ŞUBAT yıl" yazısı (1,2–4,4 sn), ses −16 LUFS'e eşitlendi. Konuşma ve dudak uyumu dinlenmedi.
+
+## VHS denemesi — ntsc-rs (2026-11-29)
+
+ntsc-rs v0.9.7 (resmî sürüm, `~/Maras90lar/araclar/ntsc-rs/`), komut satırı aracı, varsayılan ayarlar. Her klip önce 480 satıra indirilip efektlendi (`ntsc-rs-cli -i klip -o vhs/klip --scale 480`), sonra 720x1280'e büyütüldü; yazılar efektten **sonra** eklendi (efekt önce uygulanınca yazılar da bozuluyordu).
+Çıktı: `~/Maras90lar/12subat/12subat_bayrami_v1_vhs.mp4` (24,3 sn). Karşılaştırma: `~/Maras90lar/12subat/karsilastirma_vhs.png`. Klip başına işlem süresi birkaç saniye, kredi yok.
