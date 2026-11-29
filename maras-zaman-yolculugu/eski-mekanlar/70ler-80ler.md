@@ -30,3 +30,12 @@ C01 beyazdan açılır, C04 beyaz ışıkla biter; aradakiler düz kesme.
   - C02-b2: "Seksen iki! Otobüs geliyo, binelim mi?" → 2,46 sn'de bitiyor, sonra kamera otobüse dönüyor
   - C04-b2: "Galan bu kadar ede'ler!" → 1,84 sn'de bitiyor, el sallıyor, beyaz ışık
 - Yeni birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v2.mp4` (32,4 sn), aynı yazılar ve ses ayarı. Tam dökümde dört replik de eksiksiz. Not: model "gardaşlar"ı (C03) "kardeşler" diye söylüyor; ağız hafif.
+
+## Düzeltme — karakterin boyu (2026-11-29)
+
+- Kullanıcı: bazı sahnelerde karakter çevredeki insanlara göre çok uzun görünüyor. Sebep: C01 (1976) ve C02 (1982) referans fotoğrafları yüksekten (üst geçit / bina) çekilmiş; kare o yüksek bakışı koruyup karakteri sokak seviyesinde ön plana koymuştu.
+- Çözüm: karakter bakışa uygun yüksek bir yere kondu. H3 sınırı 440 → 512 (kullanıcı onayı). Yeni kareler (Nano Banana x4, 0 kredi):
+  - C01: yaya üst geçidinin üstünde, korkuluk belinde, aşağıda cadde, arkada kale tepesi + minare.
+  - C02: Kıbrıs Meydanı'na bakan balkonda, sardunyalı korkuluk, aşağıda kırmızı-beyaz otobüsler.
+- Videolar (Omni 1.2 Flash, 4 sn, 12'şer kredi): C01-a beyaz→kare (sessiz), C01-b kareden replik ("Yetmiş altı ede'ler, çarşı kaynayıyo!" 2,5 sn'de bitiyor); C02-a kareden replik + kamerayı otobüse çevirme ("Seksen iki! Otobüs geliyo, binelim mi?" 2,4 sn), C02-b C02-a'nın son karesinden meydan/otobüs. C02-b'nin son saniyesinde kamera kendine dönünce Flow farklı bir yüz üretti → C02-b 2,4 sn'de kesildi.
+- Dosyalar: `~/Maras90lar/olcek-duzeltme/`. Yeni birleşik: `~/Maras90lar/70ler80ler/maras_70ler80ler_v3.mp4` (30,7 sn). Dört replik tam.

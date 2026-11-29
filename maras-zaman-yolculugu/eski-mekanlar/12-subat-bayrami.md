@@ -31,3 +31,9 @@ ntsc-rs v0.9.7 (resmî sürüm, `~/Maras90lar/araclar/ntsc-rs/`), komut satırı
 Çıktı: `~/Maras90lar/12subat/12subat_bayrami_v1_vhs.mp4` (24,3 sn). Karşılaştırma: `~/Maras90lar/12subat/karsilastirma_vhs.png`. Klip başına işlem süresi birkaç saniye, kredi yok.
 
 **Karar:** Kullanıcı VHS (ntsc-rs) görünümünü beğenmedi; videolar orijinal (efektsiz) hâliyle kalacak. Asıl sürüm: `12subat_bayrami_v1.mp4`.
+
+## Düzeltme — karakterin boyu, B02 (2026-11-29)
+
+- B02 (1988) karesinde karakter kalabalığın üstünden dev gibi yükseliyordu (referans fotoğraf yüksekten çekilmiş). Yeni kare: meydana bakan birinci kat balkonu, korkuluk belinde, aşağıda bayraklı kalabalık, arkada kale tepesi (H3, 0 kredi).
+- Video: B02-a beyaz→kare 4 sn (sessiz) + B02-b kareden 4 sn replik "Seksen sekiz! Coşku aynı ede'ler!" (2,8 sn'de bitiyor), sonra kamerayı kalabalığa çeviriyor. 24 kredi (H3: 500/512).
+- Yeni birleşik: `~/Maras90lar/12subat/12subat_bayrami_v2.mp4` (24,3 sn). Üç replik tam.
