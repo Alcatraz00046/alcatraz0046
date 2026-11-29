@@ -94,3 +94,7 @@ Kural: Her adımdan sonra bir satır ekle. Yeni oturum önce bu dosyayı okur ve
 
 ## İndirme (2026-11-28 23:25)
 Kullanıcı Chrome'da indirme izni verdi. Tur 2'nin 10 klibi H3 projesinden 720p olarak indirildi → `~/Maras90lar/klipler/K01.mp4` … `K10.mp4`. Hepsi 8,04 sn, 720x1280, sesli (ortalama ses −17 ile −26 dB arası; ses izi boş değil). Sırayla birleştirilmiş ham önizleme: `~/Maras90lar/maras90lar_ham_onizleme.mp4` (80,4 sn, kurgu/yazı yok). Konuşma ve dudak uyumu hâlâ insan kulağıyla kontrol edilmeli.
+
+## Kurgu v1 (2026-11-29)
+
+`~/Maras90lar/maras90lar_kurgu_v1.mp4` — 81 sn, 720x1280, H.264 + AAC. K01–K10 düz kesme; K02'de 1,5–5,7 sn arası yumuşak giriş/çıkışlı **"KAHRAMANMARAŞ · AĞUSTOS 1996"** yazısı (Arial Bold, beyaz, gölgeli, alt bölüm). Her klibin sesi loudnorm ile −16 LUFS'e eşitlendi (klipler arası ses farkı giderildi). Müzik eklenmedi. Konuşma/dudak uyumu hâlâ dinlenerek kontrol edilmeli.
