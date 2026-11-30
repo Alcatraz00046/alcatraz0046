@@ -33,3 +33,4 @@ Görsel: `~/Maras90lar/sahne-katalogu/sahne-katalogu.png`. Yıl sırasına göre
 ## Son haller klasörü (2026-12-01)
 
 `~/Maras90lar/SON_HALLER/` — 01 birleşik 4-5-6-7, 02 birleşik 17-16-9-12, 03 1960'lar, 04 70'ler–80'ler, 05 12 Şubat (= sahne 8-13-14), 06 2000'ler, 07 bekleyen fotoğraflar (v5); `telefon/` altında küçük kopyalar, `OKU.txt`, `sahne-katalogu.png`. Kaynak klipler yerinde (kopyalandı, taşınmadı).
+- Kullanıcı isteğiyle sadeleştirildi: `SON_HALLER/` içinde yalnız 3 video kaldı — `01_birlesik_4-5-6-7`, `02_birlesik_17-16-9-12`, `03_12subat_8-13-14`. Diğer kopyalar, telefon kopyaları, OKU.txt ve katalog görseli silindi (asılları kendi klasörlerinde).
