@@ -29,3 +29,7 @@ Görsel: `~/Maras90lar/sahne-katalogu/sahne-katalogu.png`. Yıl sırasına göre
 - **Birleşik 2 — 9, 17, 16, 12** (kullanıcının sırası): `~/Maras90lar/birlesik/maras_birlesik_9-17-16-12.mp4` (28,0 sn, + `_kucuk`). Şekerdere 80'ler → Gazi Ortaokulu 2009 → Arasta Çarşısı 2006 → Kale dibi 1983. Beyazlar kırpıldı: D03-a ilk 1,35 sn, D01-a ilk 1,2 sn (mercek dahil), D03-b 3,1 sn'den sonrası, C04-b2 3,15 sn'den sonrası. Her sahnede yer + yıl yazısı. Düz kesme.
 - **Birleşik 2 düzeltme — 12, 17, 16, 9** (kullanıcı: sondakini başa, baştakini sona): `~/Maras90lar/birlesik/maras_birlesik_12-17-16-9.mp4` (28 sn, + `_kucuk`). Kesimler ve yazılar aynı.
 - **Birleşik 2 düzeltme 2 — 17, 16, 9, 12** (kullanıcı: ilk sahneyi en sona): `~/Maras90lar/birlesik/maras_birlesik_17-16-9-12.mp4` (28 sn, + `_kucuk`).
+
+## Son haller klasörü (2026-12-01)
+
+`~/Maras90lar/SON_HALLER/` — 01 birleşik 4-5-6-7, 02 birleşik 17-16-9-12, 03 1960'lar, 04 70'ler–80'ler, 05 12 Şubat (= sahne 8-13-14), 06 2000'ler, 07 bekleyen fotoğraflar (v5); `telefon/` altında küçük kopyalar, `OKU.txt`, `sahne-katalogu.png`. Kaynak klipler yerinde (kopyalandı, taşınmadı).
