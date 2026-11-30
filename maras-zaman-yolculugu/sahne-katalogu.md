@@ -1,0 +1,24 @@
+# Sahne kataloğu — birleştirme için (2026-12-01)
+
+Görsel: `~/Maras90lar/sahne-katalogu/sahne-katalogu.png`. Yıl sırasına göre numaralı. "Yeni" = selfie çubuğu, beyaz geçiş yok; "Eski" = kol boyu selfie, karakter büyük, bazılarında beyaz geçiş.
+
+| # | Sahne | Kaynak klip(ler) | Süre | Söz | Kural |
+|---|---|---|---|---|---|
+| 1 | Ulu Cami karşısı 1963 | `60lar/klipler/E01-1963-a/b` | 8 sn | "Ulu Cami karşısı, altmış üç!" | Yeni |
+| 2 | Zafer Cip Durağı 1967 | `60lar/klipler/E02-1967-a/b` | 8 sn | "Zafer Cip Durağı, altmış yedi!" | Yeni |
+| 3 | Atatürk Meydanı 1969 | `60lar/klipler/E03-1969-a/b` | 8 sn | "Atatürk Meydanı, altmış dokuz!" | Yeni |
+| 4 | Trabzon Caddesi 1970 | `bekleyenler/klipler/G03-a/b` | 8 sn | sessiz | Yeni |
+| 5 | Sütçü İmam Çeşmesi | `bekleyenler/klipler/G04-a/b` | 8 sn | "Sütçü İmam Çeşmesi!" | Yeni |
+| 6 | Cadde 1976 | `olcek-duzeltme/C01-1976-kaldirim` | 4 sn | "Yetmiş altı ede'ler, çarşı kaynayıyo!" | Eski |
+| 7 | Meslek Yüksekokulu 1978 | `bekleyenler/klipler/G06-a/b` | 8 sn | "Meslek Yüksekokulu, yetmiş sekiz!" | Yeni |
+| 8 | 12 Şubat 1980 | `12subat/klipler/B01-1980` | 8 sn | "Ede'ler, on iki Şubat seksen!..." | Eski (beyazdan açılış) |
+| 9 | Şekerdere kavşağı 80'ler | `bekleyenler/klipler/G02-a/b` | 8 sn | sessiz | Yeni |
+| 10 | Kıbrıs Meydanı 1982 (balkon) | `olcek-duzeltme/C02-1982-a/b` | ~6,4 sn | "Seksen iki! Otobüs geliyo, binelim mi?" | Eski |
+| 11 | Okul gezisi 1983 | `70ler80ler/klipler/C03-1983-a/b` | 8 sn | "Seksen üç, okul gezisi..." | Eski |
+| 12 | Kale dibi 1983 | `70ler80ler/klipler/C04-1983-a/b2` | 8 sn | "Galan bu kadar ede'ler!" | Eski (beyazla bitiş) |
+| 13 | 12 Şubat 1988 (balkon) | `olcek-duzeltme/B02-1988` | 8 sn | "Seksen sekiz! Coşku aynı ede'ler!" | Eski (beyazdan açılış) |
+| 14 | 12 Şubat 2003 (balkon) | `12subat/klipler/B03-2003` | 8 sn | "İki bin üç! ..." | Eski (beyazla bitiş) |
+| 15 | Trabzon Caddesi 2003 | `2000ler/klipler/D02-2003-a/b` | 8 sn | "Trabzon Caddesi, iki bin üç!" | Eski (beyazdan açılış) |
+| 16 | Arasta Çarşısı 2006 | `2000ler/klipler/D01-2006-a/b` | 7 sn | "Arasta Çarşısı, iki bin altı!" | Eski (beyazdan açılış) |
+| 17 | Gazi Ortaokulu 2009 | `2000ler/klipler/D03-2009-a/b` | 8 sn | "Gazi Ortaokulu, iki bin dokuz!" | Eski (beyazla bitiş) |
+| 18 | Yağmurlu sokak, cumbalı ev | `bekleyenler/klipler/G01-a/b` | 8 sn | sessiz | Yeni |
