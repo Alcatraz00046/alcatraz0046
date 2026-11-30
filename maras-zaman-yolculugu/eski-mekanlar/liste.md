@@ -56,3 +56,4 @@ Not: Fotoğraflar sohbette; Flow'a yüklemek için dosya olarak `~/Maras90lar/ye
 - v2 (kullanıcı isteği): G03'e "K.MARAŞ APARTMANLARI / ~1970", G02'ye "ŞEKERDERE KAVŞAĞI / 80'LER" yazısı eklendi. `~/Maras90lar/bekleyenler/maras_kareler_v2.mp4` (+ telefon için `_kucuk`).
 - v3 (kullanıcı): G03 yazısı "TRABZON CADDESİ / 1970" olarak düzeltildi (#3 kartpostal = Trabzon Caddesi 1970). `~/Maras90lar/bekleyenler/maras_kareler_v3.mp4` (+ `_kucuk`).
 - v4 (kullanıcı, 2026-12-01): G05 köy sofrası sahnesi çıkarıldı. Sıra: Trabzon Caddesi 1970 → Sütçü İmam Çeşmesi → Meslek Yüksekokulu 1978 → Şekerdere Kavşağı 80'ler → yağmurlu sokak. `~/Maras90lar/bekleyenler/maras_kareler_v4.mp4` (40,5 sn, + `_kucuk`).
+- v5 (kullanıcı): "TRABZON CADDESİ 1970" yazısı belirginleştirildi — üst satır 44 pt beyaz, siyah kenar, yarı saydam koyu zemin; yıl 84 pt sarı (#FFD54A), siyah kenar, koyu zemin. Diğer yazılar aynı. `~/Maras90lar/bekleyenler/maras_kareler_v5.mp4` (+ `_kucuk`).
