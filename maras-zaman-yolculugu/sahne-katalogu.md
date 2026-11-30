@@ -22,3 +22,8 @@ Görsel: `~/Maras90lar/sahne-katalogu/sahne-katalogu.png`. Yıl sırasına göre
 | 16 | Arasta Çarşısı 2006 | `2000ler/klipler/D01-2006-a/b` | 7 sn | "Arasta Çarşısı, iki bin altı!" | Eski (beyazdan açılış) |
 | 17 | Gazi Ortaokulu 2009 | `2000ler/klipler/D03-2009-a/b` | 8 sn | "Gazi Ortaokulu, iki bin dokuz!" | Eski (beyazla bitiş) |
 | 18 | Yağmurlu sokak, cumbalı ev | `bekleyenler/klipler/G01-a/b` | 8 sn | sessiz | Yeni |
+
+## Birleştirmeler (2026-12-01)
+
+- **Birleşik 1 — 4, 5, 6, 7**: `~/Maras90lar/birlesik/maras_birlesik_4-5-6-7.mp4` (28,4 sn, + `_kucuk`). Trabzon Caddesi 1970 (belirgin sarı yazı) → Sütçü İmam Çeşmesi → Kahramanmaraş 1976 (beyaz açılış kullanılmadı) → Meslek Yüksekokulu 1978. Düz kesme.
+- **Birleşik 2 — 9, 17, 16, 12** (kullanıcının sırası): `~/Maras90lar/birlesik/maras_birlesik_9-17-16-12.mp4` (28,0 sn, + `_kucuk`). Şekerdere 80'ler → Gazi Ortaokulu 2009 → Arasta Çarşısı 2006 → Kale dibi 1983. Beyazlar kırpıldı: D03-a ilk 1,35 sn, D01-a ilk 1,2 sn (mercek dahil), D03-b 3,1 sn'den sonrası, C04-b2 3,15 sn'den sonrası. Her sahnede yer + yıl yazısı. Düz kesme.
